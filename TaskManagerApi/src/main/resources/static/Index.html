@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager API</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #4e73df, #1cc88a);
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            padding: 50px 20px;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 1.3em;
+            margin-bottom: 30px;
+        }
+        a.button {
+            display: inline-block;
+            padding: 12px 25px;
+            margin: 10px;
+            font-size: 1.1em;
+            color: white;
+            background-color: rgba(255,255,255,0.2);
+            border: 2px solid white;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        a.button:hover {
+            background-color: white;
+            color: #4e73df;
+        }
+        footer {
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+            padding: 10px 0;
+            background-color: rgba(0,0,0,0.2);
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Welcome to Task Manager API</h1>
+    <p>Manage your tasks efficiently with our REST API</p>
+    <!-- Link to GET all tasks -->
+    <a href="/api/tasks" target="_blank" class="button">View All Tasks</a>
+    <!-- Link to local documentation page -->
+    <a href="/docs.html" target="_blank" class="button">API Documentation</a>
+</header>
+
+<footer>
+    &copy; 2025 Task Manager API. All rights reserved.
+</footer>
+</body>
+</html>
